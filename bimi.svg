@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+    version="1.2"
+    baseProfile="tiny"
+    xmlns="http://www.w3.org/2000/svg"
+    width="1000"
+    height="1000"
+    viewBox="0 0 1000 1000">
+
+  <!-- Black background -->
+  <rect x="0" y="0" width="1000" height="1000" fill="#000000" />
+
+  <!-- Green bars -->
+  <rect x="360" y="520" width="60" height="160" fill="#00A651" />
+  <rect x="470" y="480" width="60" height="200" fill="#00A651" />
+  <rect x="580" y="440" width="60" height="240" fill="#00A651" />
+
+  <!-- SIP letters (gold) -->
+  <text
+      x="500"
+      y="380"
+      font-family="Aptos, Arial, sans-serif"
+      font-size="180"
+      text-anchor="middle"
+      fill="#D4AF37">
+    SIP
+  </text>
+
+  <!-- Arrow rising from P (gold) -->
+  <polygon
+      points="620,260 650,230 680,260 665,260 665,420 635,420 635,260"
+      fill="#D4AF37" />
+
+  <!-- JLP ENTERPRISES OF MIAMI (gray) -->
+  <text
+      x="500"
+      y="720"
+      font-family="Aptos, Arial, sans-serif"
+      font-size="48"
+      text-anchor="middle"
+      fill="#C8C8C8">
+    JLP ENTERPRISES OF MIAMI
+  </text>
+
+</svg>
